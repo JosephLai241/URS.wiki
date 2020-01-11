@@ -1,6 +1,6 @@
 Welcome to the **Universal Reddit Scraper**, the Reddit scraper that can scrape Subreddits, Redditor profiles, and post comments.
 
-This wiki merely serves as an archive for all iterations of URS. This is partly just for me to see the evolution of my programming and partly for anyone who is curious how it has evolved since its inception.
+This wiki merely serves as an archive for all iterations of URS. This exists for me to see the evolution of my programming/skills and for anyone who is also curious how it has evolved since its inception.
 
 
 &nbsp; | **v1.0** | **v2.0** | **v3.0**
