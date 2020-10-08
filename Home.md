@@ -3,7 +3,7 @@ Welcome to the **Universal Reddit Scraper**, the Reddit scraper that can scrape 
 This wiki merely serves as an archive for all iterations of URS. This exists for me to see the evolution of my programming/skills and for anyone who is also curious how this repository has evolved since its inception.
 
 
-&nbsp; | **v1.0** | **v2.0** | **v3.0**
+&nbsp; | **v1.0** | **v2.0** | **v3.0+**
 ------- | ---- | ---- | ----
 **CLI?** | No | Yes | Yes
 **What Does It Scrape?** | Subreddits Only | Subreddits Only | Subreddits, Redditors, Post Comments
