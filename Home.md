@@ -1,6 +1,18 @@
-Welcome to the **Universal Reddit Scraper**, the Reddit scraper that can scrape Subreddits, Redditor profiles, and post comments.
+Welcome to **URS** - a comprehensive Reddit scraping command-line tool written in Python.
 
-This wiki merely serves as an archive for all iterations of URS. This exists for me to see the evolution of my programming/skills and for anyone who is also curious how this repository has evolved since its inception.
+This wiki merely serves as a repository statistics page and an archive for all iterations of URS. This exists for me to see the evolution of my programming/skills and for anyone who is also curious how this repository has evolved since its inception.
+
+# Repository Statistics
+
+I found this dope statistics tool called [Star Chart](https://starchart.cc/) and wanted to display it somewhere in this repository. It plots the repository's stars over time, which is such a cool feature and definitely something I am very interested in seeing.
+
+[![URS stargazers over time](https://starchart.cc/JosephLai241/URS.svg)](https://starchart.cc/JosephLai241/URS)
+
+I will also display the hit count. Maybe one day this repository will blow up again because of Reddit events such as the r/wallstreetbets fiasco that occurred in late January 2021.
+
+[![URS hitcount](http://hits.dwyl.io/JosephLai241/URS.svg)](http://hits.dwyl.io/JosephLai241/URS)
+
+I would love to see these statistics if something like that happens again, so consider the media above as future-proofing this wiki.
 
 # Major Iterations
 
