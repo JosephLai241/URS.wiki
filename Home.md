@@ -1,3 +1,8 @@
+![GitHub contributors](https://img.shields.io/github/contributors/JosephLai241/URS)
+![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/JosephLai241/URS)
+![License](https://img.shields.io/github/license/JosephLai241/URS)
+![Lines of code](https://img.shields.io/tokei/lines/github/JosephLai241/URS)
+
 Welcome to **URS** - a comprehensive Reddit scraping command-line tool written in Python.
 
 This wiki merely serves as a repository statistics page and an archive for all iterations of URS. This exists for me to see the evolution of my programming/skills and for anyone who is also curious how this repository has evolved since its inception.
