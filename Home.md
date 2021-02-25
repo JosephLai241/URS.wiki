@@ -38,7 +38,7 @@ This is a table displaying the differences among the major iterations of URS.
 
 # v3.0.0+ Iterations
 
-Here I am listing additional changes that were built on top of v3.0.0. This is basically a modified version of the [Releases](https://github.com/JosephLai241/URS/blob/master/docs/Releases.md) document 
+Here I am listing additional changes that were built on top of v3.0.0. This is basically a modified version of the [Releases](https://github.com/JosephLai241/URS/blob/master/docs/Releases.md) document.
 
 ## v3.2.0 - Added Analytical Tools - February 25, 2021
 
