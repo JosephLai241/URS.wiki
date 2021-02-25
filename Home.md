@@ -47,8 +47,11 @@ Here I am listing additional changes that were built on top of v3.0.0. This is b
 * Added analytical tools 
 * Significantly improved JSON structure
 * Deprecated `--json`
+* Added many new flags
 * Improved error handling and logging
-* Bug fixes 
+* Bug fixes
+* New method comment style (Numpy/Scipy docstrings)
+* Code refactor
 
 ---
 
@@ -161,7 +164,7 @@ Here I am listing additional changes that were built on top of v3.0.0. This is b
 
 ### **SUMMARY**
 
-* Added more directories
+* Added more directories within the `date` directory
 
 ---
 
@@ -211,7 +214,7 @@ Here I am listing additional changes that were built on top of v3.0.0. This is b
 ### **SUMMARY**
 
 * *Major* code refactor
-* Logging
+* Introduced logging capabilities
 * Introducing the `scrapes` directory
 * Aesthetic changes
     + New ASCII art
