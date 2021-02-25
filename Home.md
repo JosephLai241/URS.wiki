@@ -40,7 +40,17 @@ This is a table displaying the differences among the major iterations of URS.
 
 Here I am listing additional changes that were built on top of v3.0.0. This is basically a modified version of the [Releases](https://github.com/JosephLai241/URS/blob/master/docs/Releases.md) document.
 
-## v3.2.0 - Added Analytical Tools - February 25, 2021
+## v3.2.0 - February 25, 2021
+
+### **SUMMARY**
+
+* Added analytical tools 
+* Significantly improved JSON structure
+* Deprecated `--json`
+* Improved error handling and logging
+* Bug fixes 
+
+---
 
 ### Added
 
@@ -147,7 +157,13 @@ Here I am listing additional changes that were built on top of v3.0.0. This is b
 * User interface
     + Removed the `--json` flag since it is now the default export option.
 
-## v3.1.2 - Added More Directories - February 05, 2021
+## v3.1.2 - February 05, 2021
+
+### **SUMMARY**
+
+* Added more directories
+
+---
 
 ### Added
 
@@ -166,7 +182,13 @@ Here I am listing additional changes that were built on top of v3.0.0. This is b
     + Uploaded new demo GIFs.
 * Made a minor change to PRAW credentials guide.
 
-## v3.1.1 - Added Time Filters for Subreddit Categories - June 27, 2020
+## v3.1.1 - June 27, 2020
+
+### **SUMMARY**
+
+* Added time filters for Subreddit categories
+
+---
 
 ### Added
 
@@ -184,7 +206,18 @@ Here I am listing additional changes that were built on top of v3.0.0. This is b
     + Updated `STYLE_GUIDE`.
         * Made minor formatting changes to scripts to reflect new rules.
 
-## v3.1.0 - Major Code Refactor, Logging, Introducing the `scrapes` Directory, and Aesthetic Changes - June 22, 2020
+## v3.1.0 - June 22, 2020
+
+### **SUMMARY**
+
+* *Major* code refactor
+* Logging
+* Introducing the `scrapes` directory
+* Aesthetic changes
+    + New ASCII art
+    + Added color to terminal output
+
+---
 
 ### Added
 
