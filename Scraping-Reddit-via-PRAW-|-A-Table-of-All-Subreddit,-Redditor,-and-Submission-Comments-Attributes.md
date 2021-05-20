@@ -1,5 +1,3 @@
-### A Table of All Subreddit, Redditor, and Submission Comments Attributes
-
 These attributes are included in each scrape. 
 
 | Subreddits (submissions) | Redditors                        | Submission Comments |
