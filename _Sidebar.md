@@ -2,8 +2,7 @@
 
 ## Scraping Reddit via PRAW
 
-* Getting Started
-* Rate Limits
+* [Getting Started and Rate Limits](https://github.com/JosephLai241/URS/wiki/Scraping-Reddit-via-PRAW:-Getting-Started-and-Rate-Limits)
 * Table of All Subreddit, Redditor, and Submission Comments Attributes
 * Available Flags
 
