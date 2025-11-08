@@ -1,0 +1,32 @@
+This page contains a non-exhaustive list of places where this project has been cited or referenced.
+
+- [(2020) i-intelligence's *2020 Open Source Intelligence Tools and Resources Handbook* (Page 58)](https://i-intelligence.eu/uploads/public-documents/OSINT_Handbook_2020.pdf)
+  - Authors
+    - Aleksandra Bielska
+    - Noa Rebecca Kurz
+    - Yves Baumgartner
+    - Vytenis Benetis
+- [(2020) "How college students are handling COVID-19"](https://towardsdatascience.com/how-college-students-are-handling-covid-19-3705016205fe/)
+  - Author: Michelle Xia
+- [(2020) "Masculinity" - How masculinity is represented through different digital platforms use-cultures](https://metodosdigitais.fcsh.unl.pt/?page_id=1876)
+  - Authors
+    - Fernanda Benquerer Costa
+    - Alexandra Deem
+    - Marcia Lisboa
+    - Saide Mobayed
+    - Paulina Sierra
+- [(2021) DAN+: Danish Nested Named Entities and Lexical Normalization (Department of Computer Science, IT University of Copenhagen, Copenhagen, Denmark)](https://www.researchgate.net/publication/351841226_DaN_Danish_Nested_Named_Entities_and_Lexical_Normalization/fulltext/60ace28392851c168e3bd250/DaN-Danish-Nested-Named-Entities-and-Lexical-Normalization.pdf?origin=scientificContributions)
+  - Authors
+    - Barbara Plank
+    - Kristian Nørgaard Jensen
+    - Rob van der Goot
+- [(2025) "Whose voices are heard? Gender disparities in platform-facilitated discrimination and content moderation"](https://www.sciencedirect.com/science/article/pii/S0950584925002381#b51)
+  - Authors
+    - Lauren Olson
+    - Ricarda Anna-Lena Fischer
+    - Tom P. Humbert
+    - Florian Kunneman
+    - Emitzá Guzmán
+- [(2025) 8 Best Reddit Scrapers in 2025](https://www.scrapediary.com/best-reddit-scrapers/)
+  - Author: Oliver Lompart
+- [(2025) 10 Best Reddit Scrapers in 2025: Your Guide for Data Extraction](https://databar.ai/blog/article/10-best-reddit-scrapers-in-2025-your-guide-for-data-extraction)
